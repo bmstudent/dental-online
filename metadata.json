@@ -1,0 +1,6 @@
+{
+  "name": "Maison de Dentiste",
+  "description": "Telegram Mini App for dentist appointment scheduling with beautiful modern UI and secure background operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
